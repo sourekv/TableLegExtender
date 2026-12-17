@@ -2,7 +2,7 @@
 
 7 Dec 2026 · Česky: [shelf_upgrade_CS.md](shelf_upgrade_CS.md)
 
-**Status: done 12 Dec 2026.** Holes drilled with the jig and gauges, opened up to 5.3 mm, shelf bolted with four M5 × 10 bolts and flat nuts.
+**Status: done 12 Dec 2026.** Holes drilled with the jig and gauges, opened up to 5.3 mm, shelf bolted with four M5 × 10 bolts and flat nuts. The original silver bolts have been replaced with black ones, in the joint and on the frame.
 
 The extendable telescopic shelf over the microwave is fixed at one width: where the two top sheet-metal panels overlap, they are joined with four M5 bolts and flat nuts, two at the front and two at the rear. The joint can be taken apart.
 
@@ -25,7 +25,7 @@ The top surface is made of two sheet-metal panels that slide over each other whe
 
 | Item | Specification |
 | --- | --- |
-| Bolts | M5 × 10 mm furniture joint connector bolts (flat wide head, hex socket), silver, 4 pcs. Same type as the M6 screws supplied with the shelf, only smaller. They stick out about 3.4 mm past the nut inside (used). M5 × 8 is also enough; it sticks out about 1.4 mm. |
+| Bolts | M5 × 10 mm furniture joint connector bolts (flat wide head, hex socket), black, 4 pcs. Same type as the black M6 × 30 bolts on the frame, only smaller. With the 1.6 mm fold spacer they stick out about 1.8 mm past the nut. M5 × 8 is too short with the spacer: it does not reach the end of the nut thread. |
 | Nuts | M5 flat rectangular (10 × 15 × 1.5 mm plate with a 2 mm boss, as used in aluminium profiles), 4 pcs |
 | Washers | none: the wide bolt head replaces one outside, the nut plate inside |
 | Drill bits | 2 mm for pilot holes, 4.2 mm intermediate, 5.3 mm for the final hole |

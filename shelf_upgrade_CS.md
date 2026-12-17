@@ -2,7 +2,7 @@
 
 7. 12. 2026 · English: [shelf_upgrade_EN.md](shelf_upgrade_EN.md)
 
-**Stav: hotovo 12. 12. 2026.** Otvory navrtané podle přípravku a měrek, převrtané na 5,3 mm, polička sešroubovaná čtyřmi šrouby M5 × 10 s plochými maticemi.
+**Stav: hotovo 12. 12. 2026.** Otvory navrtané podle přípravku a měrek, převrtané na 5,3 mm, polička sešroubovaná čtyřmi šrouby M5 × 10 s plochými maticemi. Původní stříbrné šrouby jsou vyměněné za černé, ve spoji i na rámu.
 
 Výklopná teleskopická polička nad mikrovlnku se zafixuje v jedné šířce: dvě horní plechové desky se v místě překryvu spojí čtyřmi šrouby M5 s plochými maticemi, dvěma vpředu a dvěma vzadu. Spoj jde rozebrat.
 
@@ -25,7 +25,7 @@ Horní plochu tvoří dvě plechové desky, které se při roztahování zasouva
 
 | Položka | Parametr |
 | --- | --- |
-| Šrouby | M5 × 10 mm, nábytkový šroub s plochou širokou hlavou a imbusem (anglicky joint connector bolt), stříbrný, 4 kusy. Stejný typ jako šrouby M6 dodané s poličkou, jen menší. Za maticí uvnitř přečnívají asi 3,4 mm (použité). Stačí i M5 × 8, ty přečnívají asi 1,4 mm. |
+| Šrouby | M5 × 10 mm, nábytkový šroub s plochou širokou hlavou a imbusem (anglicky joint connector bolt), černý, 4 kusy. Stejný typ jako černé šrouby M6 × 30 na rámu, jen menší. S vymezovacím páskem 1,6 mm přečnívají za maticí asi 1,8 mm. M5 × 8 jsou s páskem krátké, nedosáhnou na konec závitu matice. |
 | Matice | M5 ploché obdélníkové (destička 10 × 15 × 1,5 mm s nákružkem 2 mm, jako matice do hliníkových profilů), 4 kusy |
 | Podložky | žádné: zvenku ji nahradí široká hlava šroubu, zevnitř destička ploché matice |
 | Vrtáky | 2 mm na navrtání, 4,2 mm mezikrok, 5,3 mm na konečnou díru |
