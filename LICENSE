@@ -1,0 +1,13 @@
+TableLegExtender
+Copyright (c) 2026 Vladimir Sourek
+
+This work (OpenSCAD models, render script, STL and 3MF files, images and
+documentation) is licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0).
+
+Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The library OpenscadPrintLib used by the models is a separate project under
+the same license (CC BY-NC-SA 4.0).

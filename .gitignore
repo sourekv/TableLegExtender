@@ -1,0 +1,7 @@
+# OpenSCAD backups and editor files
+*.bak
+*~
+# local notes and settings
+HANDOFF.md
+.claude/settings.local.json
+.env
