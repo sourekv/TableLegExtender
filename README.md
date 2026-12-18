@@ -63,4 +63,6 @@ licenci), viz [LICENSE](LICENSE).
 
 ## AI Disclosure
 
+Tento projekt vznikl s pomocí Claude Code (Anthropic).
+
 This project was created with the help of Claude Code (Anthropic).
